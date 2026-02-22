@@ -1,0 +1,47 @@
+name: flutter_quickstart
+description: A Flutter quickstart template with Cubit, Chopper, and i18n.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  equatable: ^2.0.7
+
+  # Networking
+  chopper: ^8.0.0
+  json_annotation: ^4.9.0
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Routing
+  go_router: ^14.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.0
+  chopper_generator: ^8.0.0
+  json_serializable: ^6.8.0
+
+  # Testing
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  generate: true
+  uses-material-design: true

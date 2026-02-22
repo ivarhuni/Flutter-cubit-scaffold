@@ -1,0 +1,15 @@
+{
+  "@@locale": "es",
+  "appTitle": "Flutter Quickstart",
+  "homeTitle": "Inicio",
+  "loading": "Cargando...",
+  "errorGeneric": "Algo salió mal",
+  "retry": "Reintentar",
+  "postsTitle": "Publicaciones",
+  "noPostsFound": "No se encontraron publicaciones",
+  "postsByUser": "Por usuario {userId}",
+  "settingsTitle": "Configuración",
+  "languageLabel": "Idioma",
+  "themeLabel": "Tema",
+  "darkMode": "Modo oscuro"
+}

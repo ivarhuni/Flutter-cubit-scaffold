@@ -1,0 +1,26 @@
+{
+  "dart.flutterSdkPath": "",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "Dart-Code.dart-code",
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.selectionHighlight": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  "dart.lineLength": 80,
+  "files.exclude": {
+    "**/*.g.dart": false,
+    "**/*.chopper.dart": false,
+    "**/*.freezed.dart": false
+  },
+  "search.exclude": {
+    "**/*.g.dart": true,
+    "**/*.chopper.dart": true,
+    "**/*.freezed.dart": true,
+    ".dart_tool": true,
+    "build": true
+  }
+}

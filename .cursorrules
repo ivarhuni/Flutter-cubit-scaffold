@@ -1,0 +1,90 @@
+# Flutter Quickstart - Cursor Rules
+
+## Project Overview
+
+This is a Flutter application using:
+- **State Management**: Cubit (flutter_bloc) with Equatable states
+- **Networking**: Chopper HTTP client with code generation
+- **Internationalization**: Flutter's built-in l10n with ARB files
+- **Dependency Injection**: get_it service locator
+- **Routing**: go_router for declarative navigation
+- **Serialization**: json_serializable with code generation
+
+## Architecture
+
+The project follows a feature-first clean architecture:
+
+```
+lib/
+├── core/           # Shared infrastructure (API, DI, routing, theme)
+├── features/       # Feature modules, each with:
+│   └── feature_name/
+│       ├── cubit/          # Cubit + State (state management)
+│       ├── data/           # Repository, API service, models
+│       └── presentation/  # Pages and widgets
+└── l10n/           # Localization ARB files
+```
+
+## Coding Conventions
+
+### Dart/Flutter
+- Use `const` constructors wherever possible
+- Prefer single quotes for strings
+- Use `super.key` in widget constructors
+- States extend `Equatable` and use `copyWith` pattern
+- Models use `json_serializable` for JSON mapping
+- API services use `@ChopperApi` annotations
+- All user-facing strings go through l10n (AppLocalizations)
+
+### State Management (Cubit)
+- One Cubit per feature/screen
+- State classes are immutable with `copyWith`
+- Use `HomeStatus` enum pattern: `initial`, `loading`, `success`, `failure`
+- Cubits are registered in `get_it` as factories (new instance per use)
+
+### API Layer (Chopper)
+- Abstract services with `@ChopperApi` annotation
+- Repository pattern wraps services and maps responses to models
+- Generated code goes in `.chopper.dart` part files
+- Run `dart run build_runner build` after modifying API services
+
+### Dependency Injection
+- Register in `lib/core/di/injection.dart`
+- Singletons for services and repositories
+- Factories for Cubits
+- Access via `getIt<Type>()`
+
+### Localization
+- ARB files in `lib/l10n/`
+- English (`app_en.arb`) is the template
+- Access via `AppLocalizations.of(context)` or the `l10n` shorthand
+- Always add `@description` metadata for new keys in the template ARB
+
+### Routing
+- Define route paths as constants in `AppRoutes`
+- Provide Cubits via `BlocProvider` in route builders
+- Use `context.go()` / `context.push()` for navigation
+
+## Code Generation
+
+After modifying annotated files, run:
+```bash
+dart run build_runner build --delete-conflicting-outputs
+```
+
+Or use the Makefile:
+```bash
+make generate
+```
+
+## Testing
+
+- Cubits: use `bloc_test` with `MockRepository` (mocktail)
+- Repositories: mock Chopper services
+- Widgets: use `BlocProvider` with mock Cubits
+
+## File Naming
+
+- Snake_case for files and directories
+- Suffixes: `_cubit.dart`, `_state.dart`, `_page.dart`, `_service.dart`, `_repository.dart`
+- Generated files: `.g.dart` (json), `.chopper.dart` (API)

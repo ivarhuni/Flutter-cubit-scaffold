@@ -1,0 +1,57 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Quickstart",
+  "@appTitle": {
+    "description": "The application title"
+  },
+  "homeTitle": "Home",
+  "@homeTitle": {
+    "description": "Title for the home page"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "errorGeneric": "Something went wrong",
+  "@errorGeneric": {
+    "description": "Generic error message"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button label"
+  },
+  "postsTitle": "Posts",
+  "@postsTitle": {
+    "description": "Title for posts section"
+  },
+  "noPostsFound": "No posts found",
+  "@noPostsFound": {
+    "description": "Message when no posts are available"
+  },
+  "postsByUser": "By user {userId}",
+  "@postsByUser": {
+    "description": "Post attribution",
+    "placeholders": {
+      "userId": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title for settings page"
+  },
+  "languageLabel": "Language",
+  "@languageLabel": {
+    "description": "Label for language selector"
+  },
+  "themeLabel": "Theme",
+  "@themeLabel": {
+    "description": "Label for theme selector"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode toggle label"
+  }
+}

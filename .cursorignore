@@ -1,0 +1,25 @@
+# Build outputs
+build/
+.dart_tool/
+
+# Generated code (index but don't prioritize)
+**/*.g.dart
+**/*.chopper.dart
+**/*.freezed.dart
+
+# Platform directories
+android/
+ios/
+web/
+linux/
+macos/
+windows/
+
+# Dependencies
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+*.iml
+.vscode/
